@@ -1,0 +1,42 @@
+body {
+    font-family: 'Familjen Grotesk', sans-serif;
+}
+h1{
+    color: crimson;
+}
+.outline{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    column-gap: 10px;
+    
+    
+
+}
+.outline > div{
+    border: 1px solid black;
+
+    margin: 0;
+    padding: 0;
+    height: 150px;
+    text-align: center;
+
+    
+
+}
+div > p{
+    font-size:medium;
+    padding: 10px;
+    padding-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    
+    
+}
+.outline :hover{
+    background-color: brown;
+    color: white;
+}
